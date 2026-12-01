@@ -1,8 +1,8 @@
 class ReckonCli < Formula
   desc "Natural-language calculator for the command-line"
   homepage "https://github.com/appliedsyntax/reckon"
-  url "https://github.com/appliedsyntax/reckon/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "6e822003db00f9e73aceb204ada1e2b86b021008ac19594640753027543f2093"
+  url "https://github.com/appliedsyntax/reckon/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "dfe41dd540602f053ecd733b6786721e740a61a88cdc63daf7828db4a0499583"
   license "MIT"
   head "https://github.com/appliedsyntax/reckon.git", branch: "main"
 

@@ -1,6 +1,6 @@
 cask "reckon" do
-  version "0.5.0"
-  sha256 "737d810deee4dc5e457cbdb822048fa88504b043d8185f21a8073f3329e9ab3a"
+  version "0.6.0"
+  sha256 "e4dd62db5c5395114054fd4cc5165ea766e5f3b285eb98811ea910886b59cbed"
 
   url "https://github.com/appliedsyntax/reckon/releases/download/v#{version}/Reckon-#{version}-macos-universal.dmg"
   name "Reckon"
